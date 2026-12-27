@@ -33,8 +33,10 @@ Single server: `npm run build`, restart the backend, open http://127.0.0.1:8000.
 
 ## Evaluation (20 questions: 16 answerable, 4 unanswerable)
 From `backend/`: `python -m eval.evaluate` (retrieval), add `--llm` for answers, citations and refusals.
-Measured, BM25 only: `mode=bm25 questions=16 hit@5=1.00 MRR=0.94 source_precision@5=0.99`. Hybrid and LLM results: not yet measured.
-
+Measured (hybrid search, Gemini): retrieval hit 1.00, MRR 0.92, source precision 0.99;
+keyword correctness 17/17, correct source cited 17/17, refusals 3/3.
+Retrieval can return up to 8 passages. Fixes were made after seeing these questions, so
+these scores are optimistic. Keyword checks do not replace manual review.
 ## Limitations
 Keyword scoring is a rough correctness check, so review answers by hand. Without an API key,
 refusal of off-topic questions is weak.
