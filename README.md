@@ -7,6 +7,15 @@ RAG assistant over six FinBase policy PDFs, with citations and refusal when unsu
 PDFs -> PyMuPDF -> clean + section-aware chunks + dedup -> MiniLM (fastembed) -> ChromaDB
 Question -> (follow-up rewrite) -> BM25 + vector search, rank fusion -> Gemini -> answer + citations
 React UI -> FastAPI
+```mermaid
+flowchart LR
+  P[6 PDFs] --> C[Clean, chunk, dedup] --> E[MiniLM embeddings] --> V[(ChromaDB)]
+  C --> B[BM25 index]
+  U[React UI] --> A[FastAPI] --> R[Hybrid retrieval]
+  V --> R
+  B --> R
+  R --> G[Gemini] --> O[Answer + citations] --> U
+```
 
 ## Choices
 - Chunking: split on section and FAQ headings, max about 900 characters; near-identical FAQ copies removed, differing amounts kept.
