@@ -1,0 +1,137 @@
+[
+ {
+  "question": "What is the minimum FD deposit?",
+  "source": "sample_1.pdf",
+  "must_include": [
+   "1,000"
+  ]
+ },
+ {
+  "question": "What is the maximum FD amount per booking?",
+  "source": "sample_1.pdf",
+  "must_include": [
+   "50,00,000"
+  ]
+ },
+ {
+  "question": "What extra interest do senior citizens get on FDs?",
+  "source": "sample_1.pdf",
+  "must_include": [
+   "0.50%"
+  ]
+ },
+ {
+  "question": "What is the premature FD withdrawal penalty?",
+  "source": "sample_1.pdf",
+  "must_include": [
+   "1.00%"
+  ]
+ },
+ {
+  "question": "What is the standard daily UPI limit?",
+  "source": "sample_2.pdf",
+  "must_include": [
+   "1,00,000"
+  ]
+ },
+ {
+  "question": "What is the UPI limit after a PIN reset?",
+  "source": "sample_2.pdf",
+  "must_include": [
+   "5,000",
+   "24 hours"
+  ]
+ },
+ {
+  "question": "How long does a failed UPI payment take to come back?",
+  "source": "sample_2.pdf",
+  "must_include": [
+   "T+2"
+  ]
+ },
+ {
+  "question": "What compensation is paid if a UPI reversal is delayed?",
+  "source": "sample_2.pdf",
+  "must_include": [
+   "100 per calendar day"
+  ]
+ },
+ {
+  "question": "What cashback does the Neo credit card give?",
+  "source": "sample_3.pdf",
+  "must_include": [
+   "1.0%"
+  ]
+ },
+ {
+  "question": "Which spends earn no cashback on the Neo card?",
+  "source": "sample_3.pdf",
+  "must_include": [
+   "Fuel"
+  ]
+ },
+ {
+  "question": "Is there a penalty for zero balance in a savings account?",
+  "source": "sample_4.pdf",
+  "must_include": [
+   "zero penalty"
+  ]
+ },
+ {
+  "question": "How many UPI transfers are allowed per 24 hours from savings?",
+  "source": "sample_4.pdf",
+  "must_include": [
+   "20 outbound"
+  ]
+ },
+ {
+  "question": "What is the foreclosure charge before 24 months?",
+  "source": "sample_5.pdf",
+  "must_include": [
+   "3%"
+  ]
+ },
+ {
+  "question": "What is the personal loan processing fee?",
+  "source": "sample_5.pdf",
+  "must_include": [
+   "1.5%",
+   "15,000"
+  ]
+ },
+ {
+  "question": "What credit score is needed for a personal loan?",
+  "source": "sample_5.pdf",
+  "must_include": [
+   "720"
+  ]
+ },
+ {
+  "question": "What are the Video KYC agent operating hours?",
+  "source": "sample_6.pdf",
+  "must_include": [
+   "9:00 AM",
+   "8:00 PM"
+  ]
+ },
+ {
+  "question": "Does FinBase offer a 30-year home loan?",
+  "source": null,
+  "must_include": []
+ },
+ {
+  "question": "What is FinBase's share price today?",
+  "source": null,
+  "must_include": []
+ },
+ {
+  "question": "Can I buy cryptocurrency through FinBase?",
+  "source": "sample_1.pdf",
+  "must_include": ["not", "cryptocurrency"]
+ },
+ {
+  "question": "What is the weather in Delhi?",
+  "source": null,
+  "must_include": []
+ }
+]
