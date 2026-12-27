@@ -1,3 +1,4 @@
+**Live app:** https://finbase-customer-support-assistant-15th.onrender.com (free hosting: the first load can take about a minute)
 # FinBase Customer Support Assistant
 
 RAG assistant over six FinBase policy PDFs, with citations and refusal when unsupported.
