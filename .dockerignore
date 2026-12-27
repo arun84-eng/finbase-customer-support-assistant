@@ -1,0 +1,7 @@
+**/.env
+**/.venv
+**/node_modules
+**/dist
+**/vector_store
+**/__pycache__
+.git
